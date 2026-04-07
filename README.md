@@ -68,6 +68,8 @@ If you push this repo to GitHub, the workflow will:
 3. Run `build_plugin.cmd`
 4. Upload `GoalReplayTrigger.dll` as a workflow artifact
 
+The workflow is set to run on pushes to any branch, so pushing `codex/goal-replay-trigger` is enough to get your first build.
+
 ## Load the plugin
 
 Use the BakkesMod console in Rocket League:
